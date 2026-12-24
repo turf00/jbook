@@ -30,7 +30,7 @@ This page contains links for information on the JVM.
 
 [JVM Flags](jvm-flags.md)
 
-[JVM K8](jmv-k8.md)
+[JVM K8](jvm-k8.md)
 
 [JVM Memory Model](memory-model.md)
 
