@@ -3,6 +3,9 @@ site_name: JBook
 site_description: All my notes
 site_author: turf00
 site_url: https://turf00.github.io/jbook
+validation:
+  links:
+    anchors: warn
 nav:
   - Introduction: index.md
   - Coding:
@@ -73,10 +76,6 @@ theme:
     scheme: default
     primary: blue grey
     accent: light blue
-
-extra_css:
-  - stylesheets/extra.css
-  - stylesheets/links.css
 
 extra:
   social:
